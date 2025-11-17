@@ -1,0 +1,76 @@
+## Ignore build results
+bin/
+obj/
+*.exe
+*.dll
+*.app
+*.log
+*.pdb
+
+## Ignore Rider and VS Code
+.idea/
+.vscode/
+
+## Ignore temporary files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+
+## Ignore .NET Core build artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Ignore NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+*.psmdcp
+.nuget/
+packages/
+!**/packages.config
+
+## Ignore publish output
+publish/
+out/
+
+## Ignore test results
+TestResults/
+*.coverage
+*.coveragexml
+*.testresults
+*.trx
+
+## Ignore EF Core Migrations build artifacts
+Migrations/
+
+## Ignore local settings
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+## Ignore Mac and Linux system files
+.DS_Store
+*.swp
+
+## Ignore JetBrains Rider files
+*.sln.iml
+
+## Ignore ReSharper files
+_ReSharper*/
+*.DotSettings.user
+
+## Ignore logs and dumps
+*.log
+*.dmp
+
+## Ignore database files
+*.mdf
+*.ldf
+
+## Ignore docker and deployment artifacts
+docker-compose.override.yml
+.env
+.env.*
